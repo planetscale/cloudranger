@@ -1,6 +1,6 @@
 {
-  "syncToken": "1795397225",
-  "createDate": "2026-11-23-01-27-05",
+  "syncToken": "1796002025",
+  "createDate": "2026-11-30-01-27-05",
   "prefixes": [
     {
       "ip_prefix": "3.4.12.4/32",
@@ -3621,6 +3621,12 @@
       "network_border_group": "ap-southeast-1"
     },
     {
+      "ip_prefix": "15.248.208.64/26",
+      "region": "us-west-2",
+      "service": "AMAZON",
+      "network_border_group": "us-west-2"
+    },
+    {
       "ip_prefix": "18.116.0.0/14",
       "region": "us-east-2",
       "service": "AMAZON",
@@ -4525,6 +4531,12 @@
       "region": "eu-west-2",
       "service": "AMAZON",
       "network_border_group": "eu-west-2"
+    },
+    {
+      "ip_prefix": "15.248.200.0/26",
+      "region": "ap-south-1",
+      "service": "AMAZON",
+      "network_border_group": "ap-south-1"
     },
     {
       "ip_prefix": "24.110.8.0/23",
@@ -22293,6 +22305,12 @@
       "network_border_group": "eu-central-1"
     },
     {
+      "ip_prefix": "15.248.208.128/26",
+      "region": "us-west-2",
+      "service": "AMAZON",
+      "network_border_group": "us-west-2"
+    },
+    {
       "ip_prefix": "18.34.48.0/20",
       "region": "us-west-2",
       "service": "AMAZON",
@@ -26647,6 +26665,12 @@
       "region": "ap-northeast-1",
       "service": "AMAZON",
       "network_border_group": "ap-northeast-1"
+    },
+    {
+      "ip_prefix": "15.248.208.0/26",
+      "region": "us-west-2",
+      "service": "AMAZON",
+      "network_border_group": "us-west-2"
     },
     {
       "ip_prefix": "16.12.56.0/23",
@@ -47241,6 +47265,12 @@
       "network_border_group": "us-west-2-den-1"
     },
     {
+      "ip_prefix": "40.35.0.0/16",
+      "region": "ap-southeast-2",
+      "service": "EC2",
+      "network_border_group": "ap-southeast-2"
+    },
+    {
       "ip_prefix": "64.66.161.0/24",
       "region": "ap-south-2",
       "service": "EC2",
@@ -49447,6 +49477,12 @@
       "region": "eu-south-1",
       "service": "EC2",
       "network_border_group": "eu-south-1"
+    },
+    {
+      "ip_prefix": "40.32.0.0/16",
+      "region": "ap-southeast-2",
+      "service": "EC2",
+      "network_border_group": "ap-southeast-2"
     },
     {
       "ip_prefix": "51.0.138.0/23",
@@ -66449,6 +66485,12 @@
       "network_border_group": "mx-central-1"
     },
     {
+      "ipv6_prefix": "2600:f0fb:c008::/48",
+      "region": "eu-central-1",
+      "service": "AMAZON",
+      "network_border_group": "eu-central-1"
+    },
+    {
       "ipv6_prefix": "2606:7b40:1000:7220::/60",
       "region": "us-west-2",
       "service": "AMAZON",
@@ -78941,12 +78983,6 @@
       "network_border_group": "us-west-2"
     },
     {
-      "ipv6_prefix": "2600:f0f1:18::/46",
-      "region": "us-east-1",
-      "service": "AMAZON",
-      "network_border_group": "us-east-1"
-    },
-    {
       "ipv6_prefix": "2600:f0f2:7014::/48",
       "region": "us-east-2",
       "service": "AMAZON",
@@ -91145,6 +91181,12 @@
       "network_border_group": "mx-central-1"
     },
     {
+      "ipv6_prefix": "2600:f0fb:c008::/48",
+      "region": "eu-central-1",
+      "service": "EC2",
+      "network_border_group": "eu-central-1"
+    },
+    {
       "ipv6_prefix": "2606:7b40:1000:7220::/60",
       "region": "us-west-2",
       "service": "EC2",
@@ -101301,12 +101343,6 @@
       "region": "us-west-2",
       "service": "EC2",
       "network_border_group": "us-west-2"
-    },
-    {
-      "ipv6_prefix": "2600:f0f1:18::/46",
-      "region": "us-east-1",
-      "service": "EC2",
-      "network_border_group": "us-east-1"
     },
     {
       "ipv6_prefix": "2600:f0f2:7014::/48",
