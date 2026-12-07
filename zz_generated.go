@@ -977,6 +977,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{3, 4, 14, 32}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "eu-west-3"}},
 	// AWS: 3.5.160.0/22, region: us-west-1
 	{&net.IPNet{IP: []byte{3, 5, 160, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "us-west-1"}},
+	// AWS: 3.45.144.0/20, region: sa-west-1
+	{&net.IPNet{IP: []byte{3, 45, 144, 0}, Mask: []byte{255, 255, 240, 0}}, IPInfo{cloud: "AWS", region: "sa-west-1"}},
 	// AWS: 15.221.36.0/22, region: ap-southeast-1
 	{&net.IPNet{IP: []byte{15, 221, 36, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "ap-southeast-1"}},
 	// AWS: 15.230.9.47/32, region: eu-west-2
@@ -1995,6 +1997,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{15, 230, 21, 0}, Mask: []byte{255, 255, 255, 0}}, IPInfo{cloud: "AWS", region: "ca-central-1"}},
 	// AWS: 15.230.67.128/26, region: us-west-1
 	{&net.IPNet{IP: []byte{15, 230, 67, 128}, Mask: []byte{255, 255, 255, 192}}, IPInfo{cloud: "AWS", region: "us-west-1"}},
+	// AWS: 16.21.104.0/22, region: us-west-2
+	{&net.IPNet{IP: []byte{16, 21, 104, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
 	// AWS: 16.195.0.0/16, region: eu-north-1
 	{&net.IPNet{IP: []byte{16, 195, 0, 0}, Mask: []byte{255, 255, 0, 0}}, IPInfo{cloud: "AWS", region: "eu-north-1"}},
 	// AWS: 18.216.0.0/14, region: us-east-2
@@ -3933,6 +3937,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{35, 54, 40, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
 	// AWS: 46.137.192.0/19, region: ap-southeast-1
 	{&net.IPNet{IP: []byte{46, 137, 192, 0}, Mask: []byte{255, 255, 224, 0}}, IPInfo{cloud: "AWS", region: "ap-southeast-1"}},
+	// AWS: 51.0.248.0/24, region: eusc-de-east-1
+	{&net.IPNet{IP: []byte{51, 0, 248, 0}, Mask: []byte{255, 255, 255, 0}}, IPInfo{cloud: "AWS", region: "eusc-de-east-1"}},
 	// AWS: 52.93.90.165/32, region: us-east-1
 	{&net.IPNet{IP: []byte{52, 93, 90, 165}, Mask: []byte{255, 255, 255, 255}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
 	// AWS: 52.93.91.112/32, region: us-east-1
@@ -6973,6 +6979,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{15, 230, 9, 252}, Mask: []byte{255, 255, 255, 254}}, IPInfo{cloud: "AWS", region: "eu-west-2"}},
 	// AWS: 15.251.0.15/32, region: us-west-1
 	{&net.IPNet{IP: []byte{15, 251, 0, 15}, Mask: []byte{255, 255, 255, 255}}, IPInfo{cloud: "AWS", region: "us-west-1"}},
+	// AWS: 16.21.100.0/22, region: us-west-2
+	{&net.IPNet{IP: []byte{16, 21, 100, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
 	// AWS: 23.228.198.0/24, region: GLOBAL
 	{&net.IPNet{IP: []byte{23, 228, 198, 0}, Mask: []byte{255, 255, 255, 0}}, IPInfo{cloud: "AWS", region: "GLOBAL"}},
 	// AWS: 35.55.33.0/24, region: us-east-2
@@ -7227,6 +7235,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{15, 230, 39, 26}, Mask: []byte{255, 255, 255, 254}}, IPInfo{cloud: "AWS", region: "us-east-2"}},
 	// AWS: 15.230.145.0/24, region: us-east-1
 	{&net.IPNet{IP: []byte{15, 230, 145, 0}, Mask: []byte{255, 255, 255, 0}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
+	// AWS: 15.248.192.0/31, region: us-south-1
+	{&net.IPNet{IP: []byte{15, 248, 192, 0}, Mask: []byte{255, 255, 255, 254}}, IPInfo{cloud: "AWS", region: "us-south-1"}},
 	// AWS: 16.56.0.0/18, region: us-east-1
 	{&net.IPNet{IP: []byte{16, 56, 0, 0}, Mask: []byte{255, 255, 192, 0}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
 	// AWS: 18.98.64.0/19, region: eu-west-3
@@ -9225,6 +9235,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{54, 253, 0, 0}, Mask: []byte{255, 255, 0, 0}}, IPInfo{cloud: "AWS", region: "ap-southeast-2"}},
 	// AWS: 96.0.120.0/21, region: ap-southeast-1
 	{&net.IPNet{IP: []byte{96, 0, 120, 0}, Mask: []byte{255, 255, 248, 0}}, IPInfo{cloud: "AWS", region: "ap-southeast-1"}},
+	// AWS: 103.14.4.0/23, region: us-east-2
+	{&net.IPNet{IP: []byte{103, 14, 4, 0}, Mask: []byte{255, 255, 254, 0}}, IPInfo{cloud: "AWS", region: "us-east-2"}},
 	// AWS: 150.222.15.127/32, region: us-east-1
 	{&net.IPNet{IP: []byte{150, 222, 15, 127}, Mask: []byte{255, 255, 255, 255}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
 	// AWS: 150.222.48.64/27, region: eu-south-1
@@ -9669,6 +9681,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{13, 248, 115, 0}, Mask: []byte{255, 255, 255, 0}}, IPInfo{cloud: "AWS", region: "ap-northeast-1"}},
 	// AWS: 15.230.154.0/23, region: ap-northeast-1
 	{&net.IPNet{IP: []byte{15, 230, 154, 0}, Mask: []byte{255, 255, 254, 0}}, IPInfo{cloud: "AWS", region: "ap-northeast-1"}},
+	// AWS: 16.21.108.0/22, region: us-west-2
+	{&net.IPNet{IP: []byte{16, 21, 108, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
 	// AWS: 16.59.0.0/16, region: us-east-2
 	{&net.IPNet{IP: []byte{16, 59, 0, 0}, Mask: []byte{255, 255, 0, 0}}, IPInfo{cloud: "AWS", region: "us-east-2"}},
 	// AWS: 16.214.16.0/22, region: eu-west-1
@@ -10081,6 +10095,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{13, 248, 69, 0}, Mask: []byte{255, 255, 255, 0}}, IPInfo{cloud: "AWS", region: "ap-northeast-1"}},
 	// AWS: 15.230.9.14/31, region: eu-west-2
 	{&net.IPNet{IP: []byte{15, 230, 9, 14}, Mask: []byte{255, 255, 255, 254}}, IPInfo{cloud: "AWS", region: "eu-west-2"}},
+	// AWS: 16.21.96.0/22, region: us-west-2
+	{&net.IPNet{IP: []byte{16, 21, 96, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
 	// AWS: 52.18.0.0/15, region: eu-west-1
 	{&net.IPNet{IP: []byte{52, 18, 0, 0}, Mask: []byte{255, 254, 0, 0}}, IPInfo{cloud: "AWS", region: "eu-west-1"}},
 	// AWS: 52.93.76.0/24, region: us-east-1
@@ -10447,6 +10463,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{54, 240, 236, 42}, Mask: []byte{255, 255, 255, 255}}, IPInfo{cloud: "AWS", region: "eu-south-1"}},
 	// AWS: 54.251.0.0/16, region: ap-southeast-1
 	{&net.IPNet{IP: []byte{54, 251, 0, 0}, Mask: []byte{255, 255, 0, 0}}, IPInfo{cloud: "AWS", region: "ap-southeast-1"}},
+	// AWS: 64.113.200.0/21, region: us-west-2
+	{&net.IPNet{IP: []byte{64, 113, 200, 0}, Mask: []byte{255, 255, 248, 0}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
 	// AWS: 99.83.110.0/24, region: us-east-1
 	{&net.IPNet{IP: []byte{99, 83, 110, 0}, Mask: []byte{255, 255, 255, 0}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
 	// AWS: 104.255.59.86/32, region: ap-south-1
@@ -11399,6 +11417,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{108, 137, 58, 192}, Mask: []byte{255, 255, 255, 192}}, IPInfo{cloud: "AWS", region: "ap-southeast-3"}},
 	// AWS: 108.137.58.64/26, region: ap-southeast-3
 	{&net.IPNet{IP: []byte{108, 137, 58, 64}, Mask: []byte{255, 255, 255, 192}}, IPInfo{cloud: "AWS", region: "ap-southeast-3"}},
+	// AWS: 15.233.42.0/23, region: ap-southeast-3
+	{&net.IPNet{IP: []byte{15, 233, 42, 0}, Mask: []byte{255, 255, 254, 0}}, IPInfo{cloud: "AWS", region: "ap-southeast-3"}},
 	// AWS: 43.218.156.0/24, region: ap-southeast-3
 	{&net.IPNet{IP: []byte{43, 218, 156, 0}, Mask: []byte{255, 255, 255, 0}}, IPInfo{cloud: "AWS", region: "ap-southeast-3"}},
 	// AWS: 43.218.158.0/23, region: ap-southeast-3
@@ -12497,6 +12517,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{52, 219, 211, 0}, Mask: []byte{255, 255, 255, 0}}, IPInfo{cloud: "AWS", region: "eu-central-1"}},
 	// AWS: 3.5.128.0/22, region: us-east-2
 	{&net.IPNet{IP: []byte{3, 5, 128, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "us-east-2"}},
+	// AWS: 16.21.104.0/22, region: us-west-2
+	{&net.IPNet{IP: []byte{16, 21, 104, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
 	// AWS: 3.5.196.0/22, region: ap-east-2
 	{&net.IPNet{IP: []byte{3, 5, 196, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "ap-east-2"}},
 	// AWS: 52.219.195.0/24, region: ap-northeast-1
@@ -12791,6 +12813,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{3, 5, 212, 0}, Mask: []byte{255, 255, 254, 0}}, IPInfo{cloud: "AWS", region: "ap-south-1"}},
 	// AWS: 3.5.220.0/22, region: me-south-1
 	{&net.IPNet{IP: []byte{3, 5, 220, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "me-south-1"}},
+	// AWS: 16.21.100.0/22, region: us-west-2
+	{&net.IPNet{IP: []byte{16, 21, 100, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
 	// AWS: 52.95.191.0/24, region: eu-west-2
 	{&net.IPNet{IP: []byte{52, 95, 191, 0}, Mask: []byte{255, 255, 255, 0}}, IPInfo{cloud: "AWS", region: "eu-west-2"}},
 	// AWS: 52.219.120.0/22, region: us-west-1
@@ -12943,6 +12967,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{16, 15, 160, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
 	// AWS: 16.15.72.0/22, region: us-east-1
 	{&net.IPNet{IP: []byte{16, 15, 72, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
+	// AWS: 16.21.108.0/22, region: us-west-2
+	{&net.IPNet{IP: []byte{16, 21, 108, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
 	// AWS: 52.219.152.0/22, region: ap-northeast-1
 	{&net.IPNet{IP: []byte{52, 219, 152, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "ap-northeast-1"}},
 	// AWS: 16.12.40.0/23, region: ap-south-1
@@ -12963,6 +12989,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{13, 248, 226, 0}, Mask: []byte{255, 255, 255, 0}}, IPInfo{cloud: "AWS", region: "GLOBAL"}},
 	// AWS: 52.219.208.0/23, region: eu-central-1
 	{&net.IPNet{IP: []byte{52, 219, 208, 0}, Mask: []byte{255, 255, 254, 0}}, IPInfo{cloud: "AWS", region: "eu-central-1"}},
+	// AWS: 16.21.96.0/22, region: us-west-2
+	{&net.IPNet{IP: []byte{16, 21, 96, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
 	// AWS: 52.82.164.0/22, region: cn-northwest-1
 	{&net.IPNet{IP: []byte{52, 82, 164, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "cn-northwest-1"}},
 	// AWS: 52.219.196.0/22, region: ap-northeast-1
@@ -14019,6 +14047,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{107, 20, 0, 0}, Mask: []byte{255, 252, 0, 0}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
 	// AWS: 3.5.160.0/22, region: us-west-1
 	{&net.IPNet{IP: []byte{3, 5, 160, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "us-west-1"}},
+	// AWS: 3.45.144.0/20, region: sa-west-1
+	{&net.IPNet{IP: []byte{3, 45, 144, 0}, Mask: []byte{255, 255, 240, 0}}, IPInfo{cloud: "AWS", region: "sa-west-1"}},
 	// AWS: 46.51.192.0/20, region: eu-west-1
 	{&net.IPNet{IP: []byte{46, 51, 192, 0}, Mask: []byte{255, 255, 240, 0}}, IPInfo{cloud: "AWS", region: "eu-west-1"}},
 	// AWS: 56.137.0.0/16, region: us-gov-west-1
@@ -14393,6 +14423,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{3, 5, 128, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "us-east-2"}},
 	// AWS: 15.181.241.0/24, region: us-east-1
 	{&net.IPNet{IP: []byte{15, 181, 241, 0}, Mask: []byte{255, 255, 255, 0}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
+	// AWS: 16.21.104.0/22, region: us-west-2
+	{&net.IPNet{IP: []byte{16, 21, 104, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
 	// AWS: 18.216.0.0/14, region: us-east-2
 	{&net.IPNet{IP: []byte{18, 216, 0, 0}, Mask: []byte{255, 252, 0, 0}}, IPInfo{cloud: "AWS", region: "us-east-2"}},
 	// AWS: 34.192.0.0/12, region: us-east-1
@@ -15085,6 +15117,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{35, 54, 40, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
 	// AWS: 46.137.192.0/19, region: ap-southeast-1
 	{&net.IPNet{IP: []byte{46, 137, 192, 0}, Mask: []byte{255, 255, 224, 0}}, IPInfo{cloud: "AWS", region: "ap-southeast-1"}},
+	// AWS: 51.0.248.0/24, region: eusc-de-east-1
+	{&net.IPNet{IP: []byte{51, 0, 248, 0}, Mask: []byte{255, 255, 255, 0}}, IPInfo{cloud: "AWS", region: "eusc-de-east-1"}},
 	// AWS: 52.200.0.0/13, region: us-east-1
 	{&net.IPNet{IP: []byte{52, 200, 0, 0}, Mask: []byte{255, 248, 0, 0}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
 	// AWS: 54.222.32.0/22, region: cn-north-1
@@ -16165,6 +16199,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{184, 72, 64, 0}, Mask: []byte{255, 255, 192, 0}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
 	// AWS: 15.193.136.0/22, region: us-west-2
 	{&net.IPNet{IP: []byte{15, 193, 136, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
+	// AWS: 16.21.100.0/22, region: us-west-2
+	{&net.IPNet{IP: []byte{16, 21, 100, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
 	// AWS: 23.228.198.0/24, region: GLOBAL
 	{&net.IPNet{IP: []byte{23, 228, 198, 0}, Mask: []byte{255, 255, 255, 0}}, IPInfo{cloud: "AWS", region: "GLOBAL"}},
 	// AWS: 35.55.33.0/24, region: us-east-2
@@ -16907,6 +16943,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{54, 253, 0, 0}, Mask: []byte{255, 255, 0, 0}}, IPInfo{cloud: "AWS", region: "ap-southeast-2"}},
 	// AWS: 96.0.120.0/21, region: ap-southeast-1
 	{&net.IPNet{IP: []byte{96, 0, 120, 0}, Mask: []byte{255, 255, 248, 0}}, IPInfo{cloud: "AWS", region: "ap-southeast-1"}},
+	// AWS: 103.14.4.0/23, region: us-east-2
+	{&net.IPNet{IP: []byte{103, 14, 4, 0}, Mask: []byte{255, 255, 254, 0}}, IPInfo{cloud: "AWS", region: "us-east-2"}},
 	// AWS: 198.41.100.0/24, region: us-east-1
 	{&net.IPNet{IP: []byte{198, 41, 100, 0}, Mask: []byte{255, 255, 255, 0}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
 	// AWS: 216.244.4.0/24, region: ap-northeast-2
@@ -17057,6 +17095,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{99, 77, 55, 36}, Mask: []byte{255, 255, 255, 255}}, IPInfo{cloud: "AWS", region: "eu-south-2"}},
 	// AWS: 99.77.246.0/24, region: eu-north-1
 	{&net.IPNet{IP: []byte{99, 77, 246, 0}, Mask: []byte{255, 255, 255, 0}}, IPInfo{cloud: "AWS", region: "eu-north-1"}},
+	// AWS: 16.21.108.0/22, region: us-west-2
+	{&net.IPNet{IP: []byte{16, 21, 108, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
 	// AWS: 16.59.0.0/16, region: us-east-2
 	{&net.IPNet{IP: []byte{16, 59, 0, 0}, Mask: []byte{255, 255, 0, 0}}, IPInfo{cloud: "AWS", region: "us-east-2"}},
 	// AWS: 16.214.16.0/22, region: eu-west-1
@@ -17211,6 +17251,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{216, 198, 192, 0}, Mask: []byte{255, 255, 255, 0}}, IPInfo{cloud: "AWS", region: "ap-northeast-1"}},
 	// AWS: 3.2.88.0/24, region: ap-southeast-7
 	{&net.IPNet{IP: []byte{3, 2, 88, 0}, Mask: []byte{255, 255, 255, 0}}, IPInfo{cloud: "AWS", region: "ap-southeast-7"}},
+	// AWS: 16.21.96.0/22, region: us-west-2
+	{&net.IPNet{IP: []byte{16, 21, 96, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
 	// AWS: 52.18.0.0/15, region: eu-west-1
 	{&net.IPNet{IP: []byte{52, 18, 0, 0}, Mask: []byte{255, 254, 0, 0}}, IPInfo{cloud: "AWS", region: "eu-west-1"}},
 	// AWS: 107.176.0.0/15, region: cn-north-1
@@ -17321,6 +17363,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{54, 79, 0, 0}, Mask: []byte{255, 255, 0, 0}}, IPInfo{cloud: "AWS", region: "ap-southeast-2"}},
 	// AWS: 54.251.0.0/16, region: ap-southeast-1
 	{&net.IPNet{IP: []byte{54, 251, 0, 0}, Mask: []byte{255, 255, 0, 0}}, IPInfo{cloud: "AWS", region: "ap-southeast-1"}},
+	// AWS: 64.113.200.0/21, region: us-west-2
+	{&net.IPNet{IP: []byte{64, 113, 200, 0}, Mask: []byte{255, 255, 248, 0}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
 	// AWS: 3.128.0.0/15, region: us-east-2
 	{&net.IPNet{IP: []byte{3, 128, 0, 0}, Mask: []byte{255, 254, 0, 0}}, IPInfo{cloud: "AWS", region: "us-east-2"}},
 	// AWS: 15.252.0.0/16, region: ap-south-1
@@ -18513,74 +18557,122 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{13, 244, 202, 40}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "af-south-1"}},
 	// AWS: 13.245.166.176/29, region: af-south-1
 	{&net.IPNet{IP: []byte{13, 245, 166, 176}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "af-south-1"}},
+	// AWS: 3.43.131.0/25, region: af-south-1
+	{&net.IPNet{IP: []byte{3, 43, 131, 0}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "af-south-1"}},
 	// AWS: 16.162.162.96/29, region: ap-east-1
 	{&net.IPNet{IP: []byte{16, 162, 162, 96}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "ap-east-1"}},
+	// AWS: 3.45.4.0/25, region: ap-east-1
+	{&net.IPNet{IP: []byte{3, 45, 4, 0}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "ap-east-1"}},
 	// AWS: 13.112.191.184/29, region: ap-northeast-1
 	{&net.IPNet{IP: []byte{13, 112, 191, 184}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "ap-northeast-1"}},
+	// AWS: 3.44.158.128/25, region: ap-northeast-1
+	{&net.IPNet{IP: []byte{3, 44, 158, 128}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "ap-northeast-1"}},
 	// AWS: 35.75.131.80/29, region: ap-northeast-1
 	{&net.IPNet{IP: []byte{35, 75, 131, 80}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "ap-northeast-1"}},
 	// AWS: 13.124.145.16/29, region: ap-northeast-2
 	{&net.IPNet{IP: []byte{13, 124, 145, 16}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "ap-northeast-2"}},
 	// AWS: 3.38.90.8/29, region: ap-northeast-2
 	{&net.IPNet{IP: []byte{3, 38, 90, 8}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "ap-northeast-2"}},
+	// AWS: 3.43.10.128/25, region: ap-northeast-2
+	{&net.IPNet{IP: []byte{3, 43, 10, 128}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "ap-northeast-2"}},
 	// AWS: 15.152.24.128/29, region: ap-northeast-3
 	{&net.IPNet{IP: []byte{15, 152, 24, 128}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "ap-northeast-3"}},
+	// AWS: 18.96.19.0/25, region: ap-northeast-3
+	{&net.IPNet{IP: []byte{18, 96, 19, 0}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "ap-northeast-3"}},
 	// AWS: 13.127.70.136/29, region: ap-south-1
 	{&net.IPNet{IP: []byte{13, 127, 70, 136}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "ap-south-1"}},
+	// AWS: 18.96.235.128/25, region: ap-south-1
+	{&net.IPNet{IP: []byte{18, 96, 235, 128}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "ap-south-1"}},
 	// AWS: 3.109.72.152/29, region: ap-south-1
 	{&net.IPNet{IP: []byte{3, 109, 72, 152}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "ap-south-1"}},
 	// AWS: 18.60.78.240/28, region: ap-south-2
 	{&net.IPNet{IP: []byte{18, 60, 78, 240}, Mask: []byte{255, 255, 255, 240}}, IPInfo{cloud: "AWS", region: "ap-south-2"}},
+	// AWS: 18.99.164.0/25, region: ap-south-2
+	{&net.IPNet{IP: []byte{18, 99, 164, 0}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "ap-south-2"}},
 	// AWS: 13.213.75.224/29, region: ap-southeast-1
 	{&net.IPNet{IP: []byte{13, 213, 75, 224}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "ap-southeast-1"}},
+	// AWS: 18.99.32.128/25, region: ap-southeast-1
+	{&net.IPNet{IP: []byte{18, 99, 32, 128}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "ap-southeast-1"}},
 	// AWS: 52.221.221.128/29, region: ap-southeast-1
 	{&net.IPNet{IP: []byte{52, 221, 221, 128}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "ap-southeast-1"}},
 	// AWS: 13.55.255.216/29, region: ap-southeast-2
 	{&net.IPNet{IP: []byte{13, 55, 255, 216}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "ap-southeast-2"}},
+	// AWS: 18.98.207.0/25, region: ap-southeast-2
+	{&net.IPNet{IP: []byte{18, 98, 207, 0}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "ap-southeast-2"}},
 	// AWS: 3.26.127.24/29, region: ap-southeast-2
 	{&net.IPNet{IP: []byte{3, 26, 127, 24}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "ap-southeast-2"}},
 	// AWS: 108.137.114.0/28, region: ap-southeast-3
 	{&net.IPNet{IP: []byte{108, 137, 114, 0}, Mask: []byte{255, 255, 255, 240}}, IPInfo{cloud: "AWS", region: "ap-southeast-3"}},
+	// AWS: 18.98.101.128/25, region: ap-southeast-3
+	{&net.IPNet{IP: []byte{18, 98, 101, 128}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "ap-southeast-3"}},
 	// AWS: 16.50.248.32/28, region: ap-southeast-4
 	{&net.IPNet{IP: []byte{16, 50, 248, 32}, Mask: []byte{255, 255, 255, 240}}, IPInfo{cloud: "AWS", region: "ap-southeast-4"}},
+	// AWS: 18.99.194.128/25, region: ap-southeast-4
+	{&net.IPNet{IP: []byte{18, 99, 194, 128}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "ap-southeast-4"}},
+	// AWS: 18.97.65.128/25, region: ap-southeast-5
+	{&net.IPNet{IP: []byte{18, 97, 65, 128}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "ap-southeast-5"}},
 	// AWS: 56.68.33.32/28, region: ap-southeast-5
 	{&net.IPNet{IP: []byte{56, 68, 33, 32}, Mask: []byte{255, 255, 255, 240}}, IPInfo{cloud: "AWS", region: "ap-southeast-5"}},
 	// AWS: 3.103.24.192/28, region: ap-southeast-6
 	{&net.IPNet{IP: []byte{3, 103, 24, 192}, Mask: []byte{255, 255, 255, 240}}, IPInfo{cloud: "AWS", region: "ap-southeast-6"}},
+	// AWS: 5.60.33.128/25, region: ap-southeast-6
+	{&net.IPNet{IP: []byte{5, 60, 33, 128}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "ap-southeast-6"}},
+	// AWS: 18.97.82.128/25, region: ap-southeast-7
+	{&net.IPNet{IP: []byte{18, 97, 82, 128}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "ap-southeast-7"}},
 	// AWS: 43.209.155.112/28, region: ap-southeast-7
 	{&net.IPNet{IP: []byte{43, 209, 155, 112}, Mask: []byte{255, 255, 255, 240}}, IPInfo{cloud: "AWS", region: "ap-southeast-7"}},
+	// AWS: 18.99.9.128/25, region: ca-central-1
+	{&net.IPNet{IP: []byte{18, 99, 9, 128}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "ca-central-1"}},
 	// AWS: 3.98.171.224/29, region: ca-central-1
 	{&net.IPNet{IP: []byte{3, 98, 171, 224}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "ca-central-1"}},
 	// AWS: 35.182.14.48/29, region: ca-central-1
 	{&net.IPNet{IP: []byte{35, 182, 14, 48}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "ca-central-1"}},
+	// AWS: 3.40.10.128/25, region: eu-central-1
+	{&net.IPNet{IP: []byte{3, 40, 10, 128}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "eu-central-1"}},
 	// AWS: 3.68.251.232/29, region: eu-central-1
 	{&net.IPNet{IP: []byte{3, 68, 251, 232}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "eu-central-1"}},
 	// AWS: 35.157.127.248/29, region: eu-central-1
 	{&net.IPNet{IP: []byte{35, 157, 127, 248}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "eu-central-1"}},
 	// AWS: 16.62.188.224/28, region: eu-central-2
 	{&net.IPNet{IP: []byte{16, 62, 188, 224}, Mask: []byte{255, 255, 255, 240}}, IPInfo{cloud: "AWS", region: "eu-central-2"}},
+	// AWS: 18.98.226.128/25, region: eu-central-2
+	{&net.IPNet{IP: []byte{18, 98, 226, 128}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "eu-central-2"}},
 	// AWS: 13.48.4.192/29, region: eu-north-1
 	{&net.IPNet{IP: []byte{13, 48, 4, 192}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "eu-north-1"}},
 	// AWS: 13.51.253.80/29, region: eu-north-1
 	{&net.IPNet{IP: []byte{13, 51, 253, 80}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "eu-north-1"}},
+	// AWS: 18.99.103.128/25, region: eu-north-1
+	{&net.IPNet{IP: []byte{18, 99, 103, 128}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "eu-north-1"}},
 	// AWS: 15.160.55.112/29, region: eu-south-1
 	{&net.IPNet{IP: []byte{15, 160, 55, 112}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "eu-south-1"}},
 	// AWS: 15.161.192.240/28, region: eu-south-1
 	{&net.IPNet{IP: []byte{15, 161, 192, 240}, Mask: []byte{255, 255, 255, 240}}, IPInfo{cloud: "AWS", region: "eu-south-1"}},
+	// AWS: 18.99.212.0/25, region: eu-south-1
+	{&net.IPNet{IP: []byte{18, 99, 212, 0}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "eu-south-1"}},
 	// AWS: 18.100.209.192/28, region: eu-south-2
 	{&net.IPNet{IP: []byte{18, 100, 209, 192}, Mask: []byte{255, 255, 255, 240}}, IPInfo{cloud: "AWS", region: "eu-south-2"}},
+	// AWS: 18.96.197.0/25, region: eu-south-2
+	{&net.IPNet{IP: []byte{18, 96, 197, 0}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "eu-south-2"}},
 	// AWS: 3.251.148.120/29, region: eu-west-1
 	{&net.IPNet{IP: []byte{3, 251, 148, 120}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "eu-west-1"}},
+	// AWS: 3.40.146.128/25, region: eu-west-1
+	{&net.IPNet{IP: []byte{3, 40, 146, 128}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "eu-west-1"}},
 	// AWS: 34.250.63.248/29, region: eu-west-1
 	{&net.IPNet{IP: []byte{34, 250, 63, 248}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "eu-west-1"}},
 	// AWS: 18.169.230.200/29, region: eu-west-2
 	{&net.IPNet{IP: []byte{18, 169, 230, 200}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "eu-west-2"}},
+	// AWS: 3.41.22.0/25, region: eu-west-2
+	{&net.IPNet{IP: []byte{3, 41, 22, 0}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "eu-west-2"}},
 	// AWS: 35.176.92.32/29, region: eu-west-2
 	{&net.IPNet{IP: []byte{35, 176, 92, 32}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "eu-west-2"}},
 	// AWS: 13.36.84.112/29, region: eu-west-3
 	{&net.IPNet{IP: []byte{13, 36, 84, 112}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "eu-west-3"}},
+	// AWS: 18.98.68.128/25, region: eu-west-3
+	{&net.IPNet{IP: []byte{18, 98, 68, 128}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "eu-west-3"}},
 	// AWS: 52.47.73.72/29, region: eu-west-3
 	{&net.IPNet{IP: []byte{52, 47, 73, 72}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "eu-west-3"}},
+	// AWS: 18.96.161.128/25, region: il-central-1
+	{&net.IPNet{IP: []byte{18, 96, 161, 128}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "il-central-1"}},
 	// AWS: 51.16.103.16/28, region: il-central-1
 	{&net.IPNet{IP: []byte{51, 16, 103, 16}, Mask: []byte{255, 255, 255, 240}}, IPInfo{cloud: "AWS", region: "il-central-1"}},
 	// AWS: 3.28.255.80/28, region: me-central-1
@@ -18591,6 +18683,10 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{15, 228, 126, 200}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "sa-east-1"}},
 	// AWS: 18.231.194.8/29, region: sa-east-1
 	{&net.IPNet{IP: []byte{18, 231, 194, 8}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "sa-east-1"}},
+	// AWS: 3.44.196.128/25, region: sa-east-1
+	{&net.IPNet{IP: []byte{3, 44, 196, 128}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "sa-east-1"}},
+	// AWS: 3.41.224.0/25, region: us-east-1
+	{&net.IPNet{IP: []byte{3, 41, 224, 0}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
 	// AWS: 34.228.4.208/28, region: us-east-1
 	{&net.IPNet{IP: []byte{34, 228, 4, 208}, Mask: []byte{255, 255, 255, 240}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
 	// AWS: 44.192.245.160/28, region: us-east-1
@@ -18599,12 +18695,18 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{44, 192, 255, 128}, Mask: []byte{255, 255, 255, 240}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
 	// AWS: 3.143.206.104/29, region: us-east-2
 	{&net.IPNet{IP: []byte{3, 143, 206, 104}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "us-east-2"}},
+	// AWS: 3.43.80.0/25, region: us-east-2
+	{&net.IPNet{IP: []byte{3, 43, 80, 0}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "us-east-2"}},
 	// AWS: 52.15.247.208/29, region: us-east-2
 	{&net.IPNet{IP: []byte{52, 15, 247, 208}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "us-east-2"}},
 	// AWS: 13.56.32.200/29, region: us-west-1
 	{&net.IPNet{IP: []byte{13, 56, 32, 200}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "us-west-1"}},
 	// AWS: 3.101.177.48/29, region: us-west-1
 	{&net.IPNet{IP: []byte{3, 101, 177, 48}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "us-west-1"}},
+	// AWS: 3.42.16.128/25, region: us-west-1
+	{&net.IPNet{IP: []byte{3, 42, 16, 128}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "us-west-1"}},
+	// AWS: 18.98.52.0/25, region: us-west-2
+	{&net.IPNet{IP: []byte{18, 98, 52, 0}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
 	// AWS: 35.82.136.192/29, region: us-west-2
 	{&net.IPNet{IP: []byte{35, 82, 136, 192}, Mask: []byte{255, 255, 255, 248}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
 	// AWS: 35.83.248.40/29, region: us-west-2
@@ -20541,6 +20643,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{43, 192, 232, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "cn-northwest-1"}},
 	// AWS: 51.72.26.128/25, region: eusc-de-east-1
 	{&net.IPNet{IP: []byte{51, 72, 26, 128}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "eusc-de-east-1"}},
+	// AWS: 51.72.40.0/25, region: eusc-de-east-1
+	{&net.IPNet{IP: []byte{51, 72, 40, 0}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "eusc-de-east-1"}},
 	// AWS: 51.72.56.0/22, region: eusc-de-east-1
 	{&net.IPNet{IP: []byte{51, 72, 56, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "eusc-de-east-1"}},
 	// AWS: 16.65.98.128/25, region: us-gov-east-1
@@ -20571,6 +20675,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{13, 196, 156, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "ap-northeast-1"}},
 	// AWS: 13.197.100.0/22, region: ap-northeast-1
 	{&net.IPNet{IP: []byte{13, 197, 100, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "ap-northeast-1"}},
+	// AWS: 13.197.174.0/23, region: ap-northeast-1
+	{&net.IPNet{IP: []byte{13, 197, 174, 0}, Mask: []byte{255, 255, 254, 0}}, IPInfo{cloud: "AWS", region: "ap-northeast-1"}},
 	// AWS: 54.116.148.128/25, region: ap-northeast-2
 	{&net.IPNet{IP: []byte{54, 116, 148, 128}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "ap-northeast-2"}},
 	// AWS: 54.117.16.0/22, region: ap-northeast-2
@@ -20715,6 +20821,12 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{184, 198, 80, 0}, Mask: []byte{255, 255, 255, 128}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
 	// AWS: 32.202.228.0/22, region: us-east-1
 	{&net.IPNet{IP: []byte{32, 202, 228, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
+	// AWS: 32.202.232.0/23, region: us-east-1
+	{&net.IPNet{IP: []byte{32, 202, 232, 0}, Mask: []byte{255, 255, 254, 0}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
+	// AWS: 32.202.234.0/23, region: us-east-1
+	{&net.IPNet{IP: []byte{32, 202, 234, 0}, Mask: []byte{255, 255, 254, 0}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
+	// AWS: 13.185.168.0/23, region: us-east-2
+	{&net.IPNet{IP: []byte{13, 185, 168, 0}, Mask: []byte{255, 255, 254, 0}}, IPInfo{cloud: "AWS", region: "us-east-2"}},
 	// AWS: 77.112.112.0/22, region: us-east-2
 	{&net.IPNet{IP: []byte{77, 112, 112, 0}, Mask: []byte{255, 255, 252, 0}}, IPInfo{cloud: "AWS", region: "us-east-2"}},
 	// AWS: 77.112.12.0/22, region: us-east-2
@@ -23999,6 +24111,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{38, 0, 240, 240, 17, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "ap-southeast-1"}},
 	// AWS: 2600:f0f1:8e::/48, region: ap-southeast-4
 	{&net.IPNet{IP: []byte{38, 0, 240, 241, 0, 142, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "ap-southeast-4"}},
+	// AWS: 2600:f0fb:c009::/48, region: us-east-1
+	{&net.IPNet{IP: []byte{38, 0, 240, 251, 192, 9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
 	// AWS: 2602:f7db::/44, region: us-east-1
 	{&net.IPNet{IP: []byte{38, 2, 247, 219, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 240, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
 	// AWS: 2606:f40:ffe0::/48, region: us-east-2
@@ -26029,6 +26143,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{38, 0, 31, 242, 194, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
 	// AWS: 2600:1ff4:800::/40, region: us-south-1
 	{&net.IPNet{IP: []byte{38, 0, 31, 244, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "us-south-1"}},
+	// AWS: 2600:f0fb:c807::/48, region: us-east-1
+	{&net.IPNet{IP: []byte{38, 0, 240, 251, 200, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
 	// AWS: 2606:f40:2100::/40, region: eu-south-2
 	{&net.IPNet{IP: []byte{38, 6, 15, 64, 33, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "eu-south-2"}},
 	// AWS: 2606:f40:8400::/39, region: us-west-2
@@ -26099,6 +26215,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{38, 0, 240, 240, 17, 39, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "eu-north-1"}},
 	// AWS: 2600:f0f0:c12d::/48, region: us-east-2
 	{&net.IPNet{IP: []byte{38, 0, 240, 240, 193, 45, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "us-east-2"}},
+	// AWS: 2600:f0fb:c808::/48, region: us-east-1
+	{&net.IPNet{IP: []byte{38, 0, 240, 251, 200, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
 	// AWS: 2606:7b40:10ff:a200::/60, region: us-west-2
 	{&net.IPNet{IP: []byte{38, 6, 123, 64, 16, 255, 162, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 255, 240, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
 	// AWS: 2606:7b40:1a3f:c340::/60, region: us-west-2
@@ -26541,6 +26659,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{38, 0, 240, 240, 17, 38, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
 	// AWS: 2600:f0f2:7013::/48, region: us-west-2
 	{&net.IPNet{IP: []byte{38, 0, 240, 242, 112, 19, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
+	// AWS: 2600:f0fb:c809::/48, region: us-east-1
+	{&net.IPNet{IP: []byte{38, 0, 240, 251, 200, 9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
 	// AWS: 2606:7b40:1b0d:8200::/56, region: eu-west-2
 	{&net.IPNet{IP: []byte{38, 6, 123, 64, 27, 13, 130, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "eu-west-2"}},
 	// AWS: 2406:da10:8000::/36, region: ap-southeast-5
@@ -31883,6 +32003,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{38, 0, 240, 240, 17, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "ap-southeast-1"}},
 	// AWS: 2600:f0f1:8e::/48, region: ap-southeast-4
 	{&net.IPNet{IP: []byte{38, 0, 240, 241, 0, 142, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "ap-southeast-4"}},
+	// AWS: 2600:f0fb:c009::/48, region: us-east-1
+	{&net.IPNet{IP: []byte{38, 0, 240, 251, 192, 9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
 	// AWS: 2602:f7db::/44, region: us-east-1
 	{&net.IPNet{IP: []byte{38, 2, 247, 219, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 240, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
 	// AWS: 2606:f40:ffe0::/48, region: us-east-2
@@ -33543,6 +33665,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{38, 0, 31, 242, 194, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
 	// AWS: 2600:1ff4:800::/40, region: us-south-1
 	{&net.IPNet{IP: []byte{38, 0, 31, 244, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "us-south-1"}},
+	// AWS: 2600:f0fb:c807::/48, region: us-east-1
+	{&net.IPNet{IP: []byte{38, 0, 240, 251, 200, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
 	// AWS: 2606:f40:2100::/40, region: eu-south-2
 	{&net.IPNet{IP: []byte{38, 6, 15, 64, 33, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "eu-south-2"}},
 	// AWS: 2606:f40:8400::/39, region: us-west-2
@@ -33597,6 +33721,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{38, 0, 240, 240, 17, 39, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "eu-north-1"}},
 	// AWS: 2600:f0f0:c12d::/48, region: us-east-2
 	{&net.IPNet{IP: []byte{38, 0, 240, 240, 193, 45, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "us-east-2"}},
+	// AWS: 2600:f0fb:c808::/48, region: us-east-1
+	{&net.IPNet{IP: []byte{38, 0, 240, 251, 200, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
 	// AWS: 2606:7b40:10ff:a200::/60, region: us-west-2
 	{&net.IPNet{IP: []byte{38, 6, 123, 64, 16, 255, 162, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 255, 240, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
 	// AWS: 2606:7b40:1a3f:c340::/60, region: us-west-2
@@ -33961,6 +34087,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{38, 0, 240, 240, 17, 38, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
 	// AWS: 2600:f0f2:7013::/48, region: us-west-2
 	{&net.IPNet{IP: []byte{38, 0, 240, 242, 112, 19, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "us-west-2"}},
+	// AWS: 2600:f0fb:c809::/48, region: us-east-1
+	{&net.IPNet{IP: []byte{38, 0, 240, 251, 200, 9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "us-east-1"}},
 	// AWS: 2606:7b40:1b0d:8200::/56, region: eu-west-2
 	{&net.IPNet{IP: []byte{38, 6, 123, 64, 27, 13, 130, 0, 0, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "AWS", region: "eu-west-2"}},
 	// AWS: 2406:da10:8000::/36, region: ap-southeast-5
@@ -38161,6 +38289,8 @@ var cloudRanges = []rangeEntry{
 	{&net.IPNet{IP: []byte{36, 8, 135, 86, 76, 255, 208, 2, 16, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 255, 255, 240, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "Cloudflare", region: "cn"}},
 	// Cloudflare: 2408:8760:107:2:1000::/68, region: "cn"
 	{&net.IPNet{IP: []byte{36, 8, 135, 96, 1, 7, 0, 2, 16, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 255, 255, 240, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "Cloudflare", region: "cn"}},
+	// Cloudflare: 2408:8763:0:2c9:1000::/68, region: "cn"
+	{&net.IPNet{IP: []byte{36, 8, 135, 99, 0, 0, 2, 201, 16, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 255, 255, 240, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "Cloudflare", region: "cn"}},
 	// Cloudflare: 2408:8766:5:3:1000::/68, region: "cn"
 	{&net.IPNet{IP: []byte{36, 8, 135, 102, 0, 5, 0, 3, 16, 0, 0, 0, 0, 0, 0, 0}, Mask: []byte{255, 255, 255, 255, 255, 255, 255, 255, 240, 0, 0, 0, 0, 0, 0, 0}}, IPInfo{cloud: "Cloudflare", region: "cn"}},
 	// Cloudflare: 2408:876c:2c0:112:1000::/68, region: "cn"
