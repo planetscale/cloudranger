@@ -9,11 +9,13 @@ on:
 
 jobs:
   generate:
+    # GITHUB_TOKEN only reads. The branch push, commit and pull request use a
+    # GitHub App token minted below.
     permissions:
-      contents: 'write'      # allow creating a branch and pushing commits
-      pull-requests: 'write' # allow opening PRs
+      contents: 'read'
 
     runs-on: ubuntu-latest
+    environment: pr-opener
 
     steps:
       - name: Checkout
@@ -57,10 +59,20 @@ jobs:
           git checkout -b "$BRANCH_NAME"
 
       - if: steps.generate.outputs.dirty == 'true'
+        name: Create GitHub App token
+        id: app-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          app-id: ${{ secrets.PR_OPENER_APP_ID }}
+          private-key: ${{ secrets.PR_OPENER_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+
+      - if: steps.generate.outputs.dirty == 'true'
         name: Push branch
         uses: ad-m/github-push-action@77c5b412c50b723d2a4fbc6d71fb5723bcd439aa # v1.0.0
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
+          github_token: ${{ steps.app-token.outputs.token }}
           branch: ${{ steps.create-branch.outputs.branch }}
 
       - if: steps.generate.outputs.dirty == 'true'
@@ -71,7 +83,7 @@ jobs:
           repo: ${{ github.repository }}
           branch: ${{ steps.create-branch.outputs.branch }}
         env:
-          GITHUB_TOKEN: ${{secrets.GITHUB_TOKEN}}
+          GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
 
       - if: steps.generate.outputs.dirty == 'true'
         name: Open pull request
@@ -90,7 +102,7 @@ jobs:
             --label "$label" \
             --base main
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
 
   # open/update an issue if a scheduled workflow fails
   notify:
