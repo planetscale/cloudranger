@@ -1,6 +1,6 @@
 {
-  "syncToken": "1796609161703",
-  "creationTime": "2026-12-06T18:06:01.7032",
+  "syncToken": "1797213920431",
+  "creationTime": "2026-12-13T18:05:20.431613",
   "prefixes": [{
     "ipv4Prefix": "34.1.208.0/20",
     "service": "Google Cloud",
@@ -1211,6 +1211,14 @@
     "scope": "europe-central2"
   }, {
     "ipv4Prefix": "34.158.224.0/20",
+    "service": "Google Cloud",
+    "scope": "europe-central2"
+  }, {
+    "ipv4Prefix": "34.183.176.0/24",
+    "service": "Google Cloud",
+    "scope": "europe-central2"
+  }, {
+    "ipv4Prefix": "34.184.175.0/24",
     "service": "Google Cloud",
     "scope": "europe-central2"
   }, {
@@ -2546,11 +2554,19 @@
     "service": "Google Cloud",
     "scope": "me-central2"
   }, {
+    "ipv4Prefix": "34.183.177.0/24",
+    "service": "Google Cloud",
+    "scope": "me-central2"
+  }, {
     "ipv4Prefix": "34.184.68.0/24",
     "service": "Google Cloud",
     "scope": "me-central2"
   }, {
     "ipv4Prefix": "34.184.119.0/24",
+    "service": "Google Cloud",
+    "scope": "me-central2"
+  }, {
+    "ipv4Prefix": "34.184.176.0/24",
     "service": "Google Cloud",
     "scope": "me-central2"
   }, {
@@ -3762,6 +3778,10 @@
     "service": "Google Cloud",
     "scope": "us-east4"
   }, {
+    "ipv4Prefix": "34.183.175.0/24",
+    "service": "Google Cloud",
+    "scope": "us-east4"
+  }, {
     "ipv4Prefix": "34.184.12.0/22",
     "service": "Google Cloud",
     "scope": "us-east4"
@@ -3779,6 +3799,10 @@
     "scope": "us-east4"
   }, {
     "ipv4Prefix": "34.184.130.0/24",
+    "service": "Google Cloud",
+    "scope": "us-east4"
+  }, {
+    "ipv4Prefix": "34.184.174.0/24",
     "service": "Google Cloud",
     "scope": "us-east4"
   }, {
@@ -4114,7 +4138,19 @@
     "service": "Google Cloud",
     "scope": "us-west1"
   }, {
+    "ipv4Prefix": "34.4.196.0/22",
+    "service": "Google Cloud",
+    "scope": "us-west1"
+  }, {
     "ipv4Prefix": "34.4.208.0/20",
+    "service": "Google Cloud",
+    "scope": "us-west1"
+  }, {
+    "ipv4Prefix": "34.4.224.0/19",
+    "service": "Google Cloud",
+    "scope": "us-west1"
+  }, {
+    "ipv4Prefix": "34.5.0.0/20",
     "service": "Google Cloud",
     "scope": "us-west1"
   }, {
@@ -4375,6 +4411,10 @@
     "scope": "us-west2"
   }, {
     "ipv4Prefix": "34.4.192.0/24",
+    "service": "Google Cloud",
+    "scope": "us-west2"
+  }, {
+    "ipv4Prefix": "34.4.200.0/21",
     "service": "Google Cloud",
     "scope": "us-west2"
   }, {
